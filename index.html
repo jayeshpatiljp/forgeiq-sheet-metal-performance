@@ -14,7 +14,7 @@
 <style>
 :root{--paper:#b8c0c4;--ink:#151c20;--muted:#465258;--line:#26343a3b;--acid:#c8f16b;--deep:#0b1115;--mono:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;--display:"Arial Narrow",Impact,system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--paper)}body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:var(--acid);color:#111}
-#stage{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at 50% 43%,#e4e8e8 0,#c1c9cc 45%,#87959b 100%);overflow:hidden}#scene{width:100%;height:100%;display:block;outline:0}.stage-vignette{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#aeb9bd88,transparent 28%,transparent 72%,#87949a66),linear-gradient(0deg,#9aa7acaa,transparent 32%,#e0e5e5aa)}.stage-grid{position:absolute;inset:0;opacity:.16;pointer-events:none;background-image:linear-gradient(#26363d22 1px,transparent 1px),linear-gradient(90deg,#26363d22 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+#stage{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at 50% 42%,#edf1ef 0,#b9c4c7 48%,#78888e 100%);overflow:hidden}#scene{width:100%;height:100%;display:block;outline:0}.stage-vignette{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#aeb9bd88,transparent 28%,transparent 72%,#87949a66),linear-gradient(0deg,#9aa7acaa,transparent 32%,#e0e5e5aa)}.stage-grid{position:absolute;inset:0;opacity:.16;pointer-events:none;background-image:linear-gradient(#26363d22 1px,transparent 1px),linear-gradient(90deg,#26363d22 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
 header{position:fixed;inset:0 0 auto;z-index:20;height:74px;border-bottom:1px solid #17252b2b;backdrop-filter:blur(14px);background:#c0c9cc72}.nav{height:100%;width:min(1440px,calc(100% - 72px));margin:auto;display:flex;align-items:center;justify-content:space-between}.brand{font-size:19px;font-weight:900;letter-spacing:-1.2px}.brand span{color:#536c36}.nav-center{display:flex;gap:30px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#34434a}.nav-center a:hover{color:#000}.nav-right{display:flex;gap:16px;align-items:center;font:10px var(--mono);text-transform:uppercase}.nav-right .availability{display:flex;gap:8px;align-items:center;color:#34434a}.dot{width:6px;height:6px;border-radius:50%;background:#6e8d3e;box-shadow:0 0 0 4px #6e8d3e20}.nav-cta{padding:11px 14px;background:#172126;color:#f2f4f1;letter-spacing:.06em}
 main{position:relative;z-index:2}.chapter{min-height:100svh;position:relative;display:flex;align-items:center;padding:130px max(7vw,28px);pointer-events:none}.chapter-inner{width:min(1380px,100%);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}.chapter-copy{max-width:560px;pointer-events:auto}.tag{font:10px var(--mono);text-transform:uppercase;letter-spacing:.16em;color:#3f535b;display:flex;align-items:center;gap:12px}.tag:before{content:"";width:26px;height:1px;background:#43585e}.hero h1{font-size:clamp(70px,11.2vw,164px);line-height:.78;letter-spacing:-.095em;font-weight:800;margin:38px 0 28px;text-transform:uppercase}.hero h1 span{display:block;color:#f1f4f2;text-shadow:0 3px 25px #53636a45}.hero h1 em{font-style:normal;color:#526c39}.lead{font-size:15px;line-height:1.85;color:#34434a;max-width:425px}.hero-actions{display:flex;align-items:center;gap:22px;margin-top:32px}.primary{display:inline-flex;align-items:center;gap:24px;padding:15px 18px;background:#172126;color:white;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;pointer-events:auto;transition:transform .25s,background .25s}.primary:hover{transform:translateY(-3px);background:#34464d}.text-link{font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;border-bottom:1px solid #28373b80;padding-bottom:5px}.side-note{font:9px var(--mono);letter-spacing:.14em;line-height:1.8;text-transform:uppercase;color:#42545a;justify-self:end;align-self:end;max-width:180px}.side-note strong{display:block;color:#f6f8f5;font-size:17px;font-weight:400;margin-bottom:8px}
 .chapter:not(.hero) .chapter-copy{grid-column:2;max-width:490px;margin-left:auto}.chapter h2{font-size:clamp(48px,7vw,94px);line-height:.88;letter-spacing:-.085em;text-transform:uppercase;margin:26px 0 22px;font-weight:760}.chapter h2 span{color:#f6f8f6}.chapter .body{font-size:14px;line-height:1.9;color:#314149;max-width:420px}.micro{margin-top:35px;border-top:1px solid #23333a44;padding-top:13px;display:flex;gap:24px;flex-wrap:wrap;font:9px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:#44545b}.micro b{font-weight:500;color:#1a272c}.chapter-no{position:absolute;left:36px;bottom:34px;font:9px var(--mono);letter-spacing:.14em;color:#33454c}.chapter-label{position:absolute;right:36px;bottom:34px;font:9px var(--mono);letter-spacing:.14em;color:#33454c;text-align:right}
@@ -47,103 +47,155 @@ footer{position:relative;z-index:3;background:#0d1519;color:#859398;padding:25px
 </main>
 <footer><div class="foot"><span><b>FORGEIQ</b> / Manufacturing, in a new dimension.</span><span>Engineering first. Intelligence in action.</span><span>© <span id="year"></span> FORGEIQ</span></div></footer>
 <script type="module">
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const canvas=document.querySelector('#scene'),loading=document.querySelector('#loading');
-let renderer,scene,camera,root,particles,scrollP=0,targetP=0,raf=0,active=true,mouseX=0,mouseY=0;
+const canvas=document.querySelector('#scene');
+const loading=document.querySelector('#loading');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
-const ease=(a,b,t)=>a+(b-a)*t;
+const smooth=(a,b,v)=>{const t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t)};
+let THREE,renderer,scene,camera,world,flatStage,cutStage,formStage,finishStage,particles;
+let progress=0,target=0,frame=0,visible=true,lastTime=0;
+let pointerX=0,pointerY=0;
+const v=(x,y,z)=>new THREE.Vector3(x,y,z);
 function pageProgress(){const max=document.documentElement.scrollHeight-innerHeight;return max>0?clamp(scrollY/max,0,1):0}
-addEventListener('scroll',()=>{targetP=pageProgress()},{passive:true});
-addEventListener('pointermove',e=>{mouseX=(e.clientX/innerWidth-.5)*2;mouseY=(e.clientY/innerHeight-.5)*2},{passive:true});
+addEventListener('scroll',()=>{target=pageProgress();},{passive:true});
+addEventListener('pointermove',e=>{pointerX=(e.clientX/innerWidth-.5)*2;pointerY=(e.clientY/innerHeight-.5)*2;},{passive:true});
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('lead-form').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const subject=encodeURIComponent('FORGEIQ factory enquiry — '+d.get('company'));const body=encodeURIComponent('Name: '+d.get('name')+'\nCompany: '+d.get('company')+'\nPhone: '+d.get('phone')+'\nLaser machines: '+d.get('machines')+'\nChallenge: '+d.get('challenge'));location.href='mailto:REPLACE-WITH-YOUR-EMAIL@example.com?subject='+subject+'&body='+body;});
-const observer=new IntersectionObserver(entries=>{active=entries[0].isIntersecting;if(active&&!reduce&&!raf)raf=requestAnimationFrame(draw);if(!active&&raf){cancelAnimationFrame(raf);raf=0}},{threshold:0});observer.observe(document.querySelector('#stage'));
-async function boot(){
- try{
- const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js');
- renderer=new THREE.WebGLRenderer({canvas,antialias:innerWidth>700,alpha:true,powerPreference:'high-performance'});
- renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.setSize(innerWidth,innerHeight,false);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
- scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0xb8c2c5,.025);
- camera=new THREE.PerspectiveCamera(38,innerWidth/innerHeight,.1,100);camera.position.set(0,3.6,11);
- scene.add(new THREE.HemisphereLight(0xeaf1f1,0x43545c,2.0));
- const key=new THREE.DirectionalLight(0xffffff,3.4);key.position.set(-5,8,7);scene.add(key);
- const rim=new THREE.DirectionalLight(0xc8f16b,2.1);rim.position.set(6,3,-5);scene.add(rim);
- const strip=new THREE.PointLight(0x7db9c4,65,16);strip.position.set(-3,1.5,3);scene.add(strip);
- root=new THREE.Group();scene.add(root);
- const metal=new THREE.MeshPhysicalMaterial({color:0x87969b,metalness:.88,roughness:.23,clearcoat:.7,clearcoatRoughness:.18});
- const darkMetal=new THREE.MeshStandardMaterial({color:0x26363d,metalness:.8,roughness:.34});
- const edgeMat=new THREE.MeshBasicMaterial({color:0xc8f16b});
- const glowMat=new THREE.MeshBasicMaterial({color:0xff6a28});
- const ground=new THREE.Mesh(new THREE.PlaneGeometry(80,80),new THREE.MeshStandardMaterial({color:0x9da9ad,metalness:.2,roughness:.85}));ground.rotation.x=-Math.PI/2;ground.position.y=-1.25;scene.add(ground);
- const grid=new THREE.GridHelper(42,70,0x34464c,0x6c7c81);grid.position.y=-1.23;grid.material.transparent=true;grid.material.opacity=.22;scene.add(grid);
- // A single folded sheet-metal enclosure, built from real extruded and bent geometry.
- const sheet=new THREE.Group();root.add(sheet);
- function plate(w,h,d,mat,x,y,z,rx=0,ry=0,rz=0){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y,z);m.rotation.set(rx,ry,rz);sheet.add(m);return m}
- const baseShape=new THREE.Shape();baseShape.moveTo(-2.55,-1.5);baseShape.lineTo(2.55,-1.5);baseShape.lineTo(2.55,1.5);baseShape.lineTo(-2.55,1.5);baseShape.closePath();
- for(const [x,y] of [[-2.05,-1.05],[2.05,-1.05],[-2.05,1.05],[2.05,1.05]]){const hole=new THREE.Path();hole.absarc(x,y,.12,0,Math.PI*2,true);baseShape.holes.push(hole)}
- const baseGeo=new THREE.ExtrudeGeometry(baseShape,{depth:.12,bevelEnabled:true,bevelSegments:2,steps:1,bevelSize:.035,bevelThickness:.025,curveSegments:20});baseGeo.computeVertexNormals();const base=new THREE.Mesh(baseGeo,metal);base.rotation.x=-Math.PI/2;base.position.y=-.12;sheet.add(base);
- // Folded walls and return flanges make the sheet read as a manufactured enclosure.
- plate(5.1,1.15,.12,metal,0,.57,-1.48,-.08,0,0);
- plate(5.1,1.15,.12,metal,0,.57,1.48,.08,0,0);
- plate(.12,1.15,2.95,metal,-2.52,.57,0,0,0,.08);
- plate(.12,1.15,2.95,metal,2.52,.57,0,0,0,-.08);
- plate(5.15,.08,.55,darkMetal,0,1.18,-1.22);
- plate(5.15,.08,.55,darkMetal,0,1.18,1.22);
- // Top face is intentionally open: the camera can read the folded geometry.
- for(let i=0;i<8;i++){const rib=plate(.035,.018,2.55,darkMetal,-2.0+i*.57,.012,0);rib.position.y=.015}
- // Countersunk fastener rings.
- const ringGeo=new THREE.TorusGeometry(.13,.018,8,32);
- for(const [x,z] of [[-2.05,-1.05],[2.05,-1.05],[-2.05,1.05],[2.05,1.05]]){const ring=new THREE.Mesh(ringGeo,edgeMat);ring.rotation.x=Math.PI/2;ring.position.set(x,-.035,z);sheet.add(ring)}
- // A suspended precision laser head and its gantry.
- const gantry=new THREE.Group();root.add(gantry);
- const beam=new THREE.Mesh(new THREE.BoxGeometry(5.8,.16,.18),darkMetal);beam.position.set(0,2.3,0);gantry.add(beam);
- const rail=new THREE.Mesh(new THREE.BoxGeometry(.1,.12,.42),edgeMat);rail.position.set(.2,2.2,0);gantry.add(rail);
- const head=new THREE.Group();head.position.set(.2,1.95,.05);gantry.add(head);
- const headBody=new THREE.Mesh(new THREE.CylinderGeometry(.24,.31,.48,8),metal);head.add(headBody);
- const nozzle=new THREE.Mesh(new THREE.ConeGeometry(.16,.46,8),darkMetal);nozzle.position.y=-.43;head.add(nozzle);
- const laser=new THREE.Mesh(new THREE.CylinderGeometry(.018,.035,2.25,8),glowMat);laser.position.set(0,-1.62,0);head.add(laser);
- const laserTip=new THREE.Mesh(new THREE.SphereGeometry(.085,12,8),new THREE.MeshBasicMaterial({color:0xffb15d}));laserTip.position.y=-2.75;head.add(laserTip);
- // Technical wireframe outlines.
- const edges=new THREE.LineSegments(new THREE.EdgesGeometry(baseGeo),new THREE.LineBasicMaterial({color:0xf2f6ed,transparent:true,opacity:.62}));edges.rotation.x=-Math.PI/2;edges.position.y=-.105;sheet.add(edges);
- // Floating CAD guide rings and axis marks.
- const guide=new THREE.Group();root.add(guide);
- for(let r=2.8;r<4.1;r+=.38){const ring=new THREE.Mesh(new THREE.TorusGeometry(r,.006,4,128),new THREE.MeshBasicMaterial({color:0xeff5ee,transparent:true,opacity:.48}));ring.rotation.x=Math.PI/2;ring.position.y=-1.18;guide.add(ring)}
- const axes=new THREE.Group();root.add(axes);
- for(let i=-5;i<=5;i++){const geo=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(i*.65,-1.2,-4),new THREE.Vector3(i*.65,-1.2,4)]);axes.add(new THREE.Line(geo,new THREE.LineBasicMaterial({color:0x52646b,transparent:true,opacity:.24})))}
- // Tiny procedural sparks and dust.
- const count=520,positions=new Float32Array(count*3),speeds=new Float32Array(count);
- for(let i=0;i<count;i++){positions[i*3]=(Math.random()-.5)*10;positions[i*3+1]=Math.random()*5-1;positions[i*3+2]=(Math.random()-.5)*8;speeds[i]=.15+Math.random()*.5}
- const pgeo=new THREE.BufferGeometry();pgeo.setAttribute('position',new THREE.BufferAttribute(positions,3));particles=new THREE.Points(pgeo,new THREE.PointsMaterial({color:0xeaf4d5,size:.023,transparent:true,opacity:.7,depthWrite:false}));scene.add(particles);
- // A bright toolpath loop on the surface.
- const pathPoints=[];for(let i=0;i<=160;i++){const t=i/160*Math.PI*2;pathPoints.push(new THREE.Vector3(Math.cos(t)*1.8,.02,Math.sin(t)*.95))}
- const pathGeo=new THREE.BufferGeometry().setFromPoints(pathPoints);const path=new THREE.Line(pathGeo,new THREE.LineBasicMaterial({color:0xc8f16b,transparent:true,opacity:.9}));sheet.add(path);
- window.__forgeScene={THREE,renderer,scene,camera,root,sheet,gantry,head,guide,particles,positions,speeds};
- loading.classList.add('hide');targetP=pageProgress();if(!reduce&&!raf)raf=requestAnimationFrame(draw);else draw(performance.now());
- }catch(err){loading.textContent='3D PREVIEW UNAVAILABLE — CONTENT REMAINS AVAILABLE';loading.classList.add('hide');console.error('FORGEIQ 3D initialization failed',err)}
+document.getElementById('lead-form').addEventListener('submit',e=>{
+ e.preventDefault();const d=new FormData(e.currentTarget);
+ const subject=encodeURIComponent('FORGEIQ factory enquiry — '+d.get('company'));
+ const body=encodeURIComponent('Name: '+d.get('name')+'\nCompany: '+d.get('company')+'\nPhone: '+d.get('phone')+'\nLaser machines: '+d.get('machines')+'\nChallenge: '+d.get('challenge'));
+ location.href='mailto:REPLACE-WITH-YOUR-EMAIL@example.com?subject='+subject+'&body='+body;
+});
+const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible&&!reduced&&renderer&&!frame)frame=requestAnimationFrame(render);if(!visible&&frame){cancelAnimationFrame(frame);frame=0;}},{threshold:0});
+observer.observe(document.querySelector('#stage'));
+function mesh(geometry,material,parent,x=0,y=0,z=0,rx=0,ry=0,rz=0){const m=new THREE.Mesh(geometry,material);m.position.set(x,y,z);m.rotation.set(rx,ry,rz);parent.add(m);return m}
+function box(parent,w,h,d,material,x,y,z,rx=0,ry=0,rz=0){return mesh(new THREE.BoxGeometry(w,h,d),material,parent,x,y,z,rx,ry,rz)}
+function line(parent,points,material){const g=new THREE.BufferGeometry().setFromPoints(points);const l=new THREE.Line(g,material);parent.add(l);return l}
+function roundedPlate(w,h,r,holes=[]){
+ const s=new THREE.Shape();s.moveTo(-w/2+r,-h/2);s.lineTo(w/2-r,-h/2);s.quadraticCurveTo(w/2,-h/2,w/2,-h/2+r);s.lineTo(w/2,h/2-r);s.quadraticCurveTo(w/2,h/2,w/2-r,h/2);s.lineTo(-w/2+r,h/2);s.quadraticCurveTo(-w/2,h/2,-w/2,h/2-r);s.lineTo(-w/2,-h/2+r);s.quadraticCurveTo(-w/2,-h/2,-w/2+r,-h/2);
+ for(const h0 of holes){const p=new THREE.Path();p.absellipse(h0[0],h0[1],h0[2],h0[2],0,Math.PI*2,true,0);s.holes.push(p)}
+ const g=new THREE.ExtrudeGeometry(s,{depth:.075,bevelEnabled:true,bevelSegments:3,steps:1,bevelSize:.025,bevelThickness:.018,curveSegments:18});g.computeVertexNormals();return g;
 }
-function draw(now=0){
- if(!renderer||!active||reduce)return;raf=requestAnimationFrame(draw);
- const p=targetP;scrollP+=(p-scrollP)*.055;
- const t=now*.00025;
- const mobile=innerWidth<700;
- // Camera path travels from raw sheet to cut, fold and final overview.
- const camKeys=[[0,[0,3.25,10.5],[0,.1,0]],[.22,[-5.6,2.6,6.4],[0,.1,0]],[.47,[4.8,2.5,5.4],[0,.15,0]],[.7,[-4.2,3.4,6.4],[0,.1,0]],[1,[0,4.6,10],[0,.1,0]]];
- let k=0;while(k<camKeys.length-2&&scrollP>camKeys[k+1][0])k++;const a=camKeys[k],b=camKeys[k+1],u=clamp((scrollP-a[0])/(b[0]-a[0]),0,1),s=u*u*(3-2*u);
- const cx=ease(a[1][0],b[1][0],s),cy=ease(a[1][1],b[1][1],s),cz=ease(a[1][2],b[1][2],s);
- camera.position.set(cx+(reduce?0:mouseX*.18),cy+(reduce?0:-mouseY*.12),cz);camera.lookAt(0,.05,0);
- const turn=scrollP*Math.PI*1.5;root.rotation.y=Math.sin(turn)*.28+Math.sin(t*.35)*.025;
- root.rotation.x=Math.sin(scrollP*Math.PI)*-.055;
- const fold=clamp((scrollP-.43)*2.8,0,1);sheet.rotation.z=Math.sin(fold*Math.PI)*.035;
- gantry.position.x=Math.sin(t*1.1)*.55+Math.sin(scrollP*Math.PI*2)*.45;head.position.x=.2+Math.sin(t*.8)*.9;
- guide.rotation.z=t*.06;guide.rotation.y=t*.04;
- const pos=particles.geometry.attributes.position.array;for(let i=0;i<pos.length/3;i++){pos[i*3+1]+=.0035;if(pos[i*3+1]>4)pos[i*3+1]=-1.4}particles.geometry.attributes.position.needsUpdate=true;
- renderer.render(scene,camera);
+function makeBolt(parent,x,y,z,mat){mesh(new THREE.CylinderGeometry(.065,.065,.035,12),mat,parent,x,y,z,Math.PI/2);mesh(new THREE.TorusGeometry(.04,.009,6,18),mat,parent,x,y+.02,z,0,0,0)}
+function build(){
+ renderer=new THREE.WebGLRenderer({canvas,antialias:innerWidth>680,alpha:true,powerPreference:'high-performance'});
+ renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.65));renderer.setSize(innerWidth,innerHeight,false);
+ renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
+ scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0xb8c2c5,.022);
+ camera=new THREE.PerspectiveCamera(36,innerWidth/innerHeight,.1,120);camera.position.set(0,3.5,11);
+ scene.add(new THREE.HemisphereLight(0xf1f5f4,0x35464d,2.15));
+ const key=new THREE.DirectionalLight(0xffffff,4.2);key.position.set(-5,9,7);scene.add(key);
+ const rim=new THREE.DirectionalLight(0xc8f16b,2.8);rim.position.set(7,4,-5);scene.add(rim);
+ const cool=new THREE.AreaLight ? null : null;
+ const fill=new THREE.PointLight(0x8ac3d0,85,18);fill.position.set(-4,2,4);scene.add(fill);
+ const floor=mesh(new THREE.PlaneGeometry(100,100),new THREE.MeshStandardMaterial({color:0x9ca9ad,metalness:.18,roughness:.86}),scene,0,-1.45,0,-Math.PI/2);
+ const grid=new THREE.GridHelper(54,90,0x263a42,0x62737a);grid.position.y=-1.43;grid.material.transparent=true;grid.material.opacity=.23;scene.add(grid);
+ world=new THREE.Group();scene.add(world);
+ const steel=new THREE.MeshPhysicalMaterial({color:0x9aa8ac,metalness:.91,roughness:.2,clearcoat:1,clearcoatRoughness:.14});
+ const brushed=new THREE.MeshPhysicalMaterial({color:0x66777e,metalness:.86,roughness:.32,clearcoat:.45});
+ const dark=new THREE.MeshStandardMaterial({color:0x202d33,metalness:.82,roughness:.3});
+ const lime=new THREE.MeshBasicMaterial({color:0xc8f16b});
+ const whiteLine=new THREE.LineBasicMaterial({color:0xf1f5ef,transparent:true,opacity:.58});
+ const orange=new THREE.MeshBasicMaterial({color:0xff7138});
+ const glow=new THREE.MeshBasicMaterial({color:0xffc078});
+ const blackGlass=new THREE.MeshPhysicalMaterial({color:0x101a20,metalness:.45,roughness:.12,clearcoat:1});
+ // Shared stage plinth and technical reference rings.
+ const plinth=mesh(new THREE.CylinderGeometry(4.35,4.55,.13,96),new THREE.MeshStandardMaterial({color:0x78878c,metalness:.55,roughness:.45}),world,0,-1.34,0);
+ const ringMat=new THREE.MeshBasicMaterial({color:0xeef4e9,transparent:true,opacity:.4});
+ for(let i=0;i<3;i++){const r=mesh(new THREE.TorusGeometry(4.65+i*.28,.008,5,160),ringMat,world,0,-1.25,0,Math.PI/2);r.rotation.z=i*.025}
+ // Stage A: precision flat blank with real punched apertures and edge highlights.
+ flatStage=new THREE.Group();world.add(flatStage);
+ const holes=[];for(let x=-2.1;x<=2.1;x+=1.4)for(let z=-1.1;z<=1.1;z+=2.2)holes.push([x,z,.105]);
+ const blank=mesh(roundedPlate(5.35,3.05,.16,holes),steel,flatStage,0,-.02,0,-Math.PI/2);
+ const blankEdges=new THREE.LineSegments(new THREE.EdgesGeometry(blank.geometry),whiteLine);blankEdges.rotation.copy(blank.rotation);blankEdges.position.copy(blank.position);flatStage.add(blankEdges);
+ for(const x of [-2.1,2.1])for(const z of [-1.1,1.1])makeBolt(flatStage,x,.025,z,dark);
+ // Laser gantry, cross rail, optical head, and animated beam.
+ const laserRig=new THREE.Group();flatStage.add(laserRig);
+ box(laserRig,6.7,.16,.2,dark,0,2.12,0);
+ box(laserRig,.13,.3,.4,lime,-.4,2.0,0);
+ const laserHead=new THREE.Group();laserHead.position.set(-.4,1.84,.02);laserRig.add(laserHead);
+ mesh(new THREE.CylinderGeometry(.25,.32,.46,10),brushed,laserHead,0,0,0);
+ mesh(new THREE.CylinderGeometry(.12,.19,.2,10),dark,laserHead,0,-.31,0);
+ mesh(new THREE.ConeGeometry(.13,.35,10),steel,laserHead,0,-.56,0);
+ const beam=mesh(new THREE.CylinderGeometry(.018,.045,1.7,10),orange,laserHead,0,-1.48,0);
+ const beamCore=mesh(new THREE.CylinderGeometry(.008,.012,1.72,8),glow,laserHead,0,-1.48,0);
+ mesh(new THREE.SphereGeometry(.09,16,12),glow,laserHead,0,-2.35,0);
+ // Rails and machine frame anchor the object in a believable factory environment.
+ for(const x of [-3.25,3.25]){box(laserRig,.15,2.6,.2,dark,x,.7,0);box(laserRig,.36,.12,.35,brushed,x,-.56,0)}
+ // Stage B: the same blank under a press-brake tool, with a formed channel emerging.
+ cutStage=new THREE.Group();world.add(cutStage);
+ const cutBlank=mesh(roundedPlate(5.35,3.05,.16,holes),steel,cutStage,0,-.02,0,-Math.PI/2);
+ const cutEdges=new THREE.LineSegments(new THREE.EdgesGeometry(cutBlank.geometry),whiteLine);cutEdges.rotation.copy(cutBlank.rotation);cutEdges.position.copy(cutBlank.position);cutStage.add(cutEdges);
+ const pathPts=[];for(let i=0;i<=120;i++){const t=i/120*Math.PI*2;pathPts.push(v(Math.cos(t)*1.65,.035,Math.sin(t)*.78))}
+ line(cutStage,pathPts,lime);
+ // Stage C: folded tray constructed from individual sheet-metal faces and realistic returns.
+ formStage=new THREE.Group();world.add(formStage);
+ const tray=new THREE.Group();formStage.add(tray);
+ box(tray,4.3,.09,2.65,steel,0,-.42,0);
+ box(tray,4.3,.72,.09,steel,0,-.04,-1.28,-.08);
+ box(tray,4.3,.72,.09,steel,0,-.04,1.28,.08);
+ box(tray,.09,.72,2.65,steel,-2.1,-.04,0,0,0,.08);
+ box(tray,.09,.72,2.65,steel,2.1,-.04,0,0,0,-.08);
+ box(tray,4.12,.055,.18,brushed,0,.33,-1.15);
+ box(tray,4.12,.055,.18,brushed,0,.33,1.15);
+ for(const x of [-1.75,1.75])for(const z of [-.95,.95])makeBolt(tray,x,-.34,z,dark);
+ // A press brake silhouette above the folded component.
+ const brake=new THREE.Group();formStage.add(brake);
+ box(brake,5.9,.22,.35,dark,0,2.05,0);
+ for(const x of [-2.65,2.65])box(brake,.3,2.9,.4,brushed,x,.62,0);
+ box(brake,5.25,.18,.22,steel,0,1.82,0);
+ const punch=mesh(new THREE.CylinderGeometry(.09,.2,1.15,4),dark,brake,0,1.22,0,0,0,Math.PI/4);
+ const die=mesh(new THREE.ConeGeometry(.42,.4,4),brushed,brake,0,-.34,0,Math.PI,0,Math.PI/4);
+ // Stage D: assembled component family, floating in a controlled CAD-like composition.
+ finishStage=new THREE.Group();world.add(finishStage);
+ const assembly=new THREE.Group();finishStage.add(assembly);
+ const mainPart=mesh(roundedPlate(3.55,2.15,.14,[[-1.25,-.65,.08],[1.25,-.65,.08],[-1.25,.65,.08],[1.25,.65,.08]]),steel,assembly,0,0,0,-Math.PI/2);
+ for(let i=0;i<3;i++){const part=mesh(roundedPlate(1.1,.72,.09,[]),brushed,assembly,-2.1+i*2.1,.42,-1.75+i*.35,-Math.PI/2);part.rotation.z=.08*(i-1)}
+ for(let i=0;i<4;i++){const fin=box(assembly,.055,.8,1.4,dark,-1.2+i*.8,.35,1.55);fin.rotation.z=.08}
+ const orbitMat=new THREE.LineBasicMaterial({color:0xc8f16b,transparent:true,opacity:.7});
+ const orbitPts=[];for(let i=0;i<=100;i++){const a=i/100*Math.PI*2;orbitPts.push(v(Math.cos(a)*3.8,1.05,Math.sin(a)*2.45))}
+ const orbit=line(finishStage,orbitPts,orbitMat);
+ // Sparse floating machining sparks / dust.
+ const n=420,arr=new Float32Array(n*3),vel=new Float32Array(n);
+ for(let i=0;i<n;i++){arr[i*3]=(Math.random()-.5)*11;arr[i*3+1]=Math.random()*4-1.2;arr[i*3+2]=(Math.random()-.5)*8;vel[i]=.12+Math.random()*.4}
+ const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(arr,3));particles=new THREE.Points(pg,new THREE.PointsMaterial({color:0xeaf4dc,size:.022,transparent:true,opacity:.72,depthWrite:false}));scene.add(particles);particles.userData.velocity=vel;
+ // Stage placement gives the scroll journey distinct scenes rather than one object spinning in place.
+ flatStage.position.set(0,0,0);cutStage.position.set(0,-.1,0);formStage.position.set(0,-.05,0);finishStage.position.set(0,0,0);
+ cutStage.scale.setScalar(.001);formStage.scale.setScalar(.001);finishStage.scale.setScalar(.001);
+ window.__forgeScene={renderer,scene,camera,world,flatStage,cutStage,formStage,finishStage};
+ loading.classList.add('hide');target=pageProgress();
+ if(reduced){updateScene(0,0);renderer.render(scene,camera)}else if(visible&&!frame)frame=requestAnimationFrame(render);
 }
-function resize(){if(!renderer)return;renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}
+function updateScene(p,time){
+ const a=1-smooth(.26,.43,p),b=smooth(.23,.48,p)*(1-smooth(.56,.75,p)),c=smooth(.48,.73,p)*(1-smooth(.82,.96,p)),d=smooth(.78,.99,p);
+ flatStage.scale.setScalar(Math.max(.001,a+b*.72));flatStage.position.y=-.08+smooth(.3,.5,p)*.15;
+ cutStage.scale.setScalar(Math.max(.001,b));cutStage.rotation.y=-.18+smooth(.25,.58,p)*.36;
+ formStage.scale.setScalar(Math.max(.001,c));formStage.position.y=-.12+smooth(.58,.82,p)*.28;
+ finishStage.scale.setScalar(Math.max(.001,d));finishStage.rotation.y=(time*.00012)+p*.65;
+ const pulse=.5+.5*Math.sin(time*.006);
+ const head=flatStage.children.find(x=>x.type==='Group');
+ if(head){const rig=head;const h=rig.children.find(x=>x.type==='Group');if(h){h.position.x=-.4+Math.sin(time*.00065)*1.7;h.position.z=Math.cos(time*.0005)*.48;}}
+ const camA=v(0,3.25,10.7),camB=v(-4.7,2.6,7.1),camC=v(4.3,3.0,7.5),camD=v(-2.5,4.1,9.2),camE=v(0,4.6,10.6);
+ const lookA=v(0,.05,0),lookB=v(0,.05,0),lookC=v(0,.1,0),lookD=v(0,.2,0),lookE=v(0,.2,0);
+ let cam,look;
+ if(p<.25){const t=smooth(0,.25,p);cam=camA.clone().lerp(camB,t);look=lookA.clone().lerp(lookB,t)}
+ else if(p<.52){const t=smooth(.25,.52,p);cam=camB.clone().lerp(camC,t);look=lookB.clone().lerp(lookC,t)}
+ else if(p<.78){const t=smooth(.52,.78,p);cam=camC.clone().lerp(camD,t);look=lookC.clone().lerp(lookD,t)}
+ else{const t=smooth(.78,1,p);cam=camD.clone().lerp(camE,t);look=lookD.clone().lerp(lookE,t)}
+ const mobile=innerWidth<700;cam.x+=mobile?pointerX*.07:pointerX*.18;cam.y-=mobile?pointerY*.04:pointerY*.1;
+ camera.position.copy(cam);camera.lookAt(look);
+ world.rotation.y=Math.sin(time*.00022)*.025+Math.sin(p*Math.PI*2)*.045;
+ particles.rotation.y=time*.000025;
+ const pos=particles.geometry.attributes.position.array,vel=particles.userData.velocity;
+ for(let i=0;i<vel.length;i++){pos[i*3+1]+=.002*vel[i];if(pos[i*3+1]>3.2)pos[i*3+1]=-1.4}
+ particles.geometry.attributes.position.needsUpdate=true;
+}
+function render(time=0){if(!renderer||!visible)return;frame=requestAnimationFrame(render);const dt=Math.min(48,time-lastTime);lastTime=time;progress+=(target-progress)*Math.min(.12,dt*.005);updateScene(progress,time);renderer.render(scene,camera)}
+function resize(){if(!renderer)return;renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.65));renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();if(reduced){updateScene(progress,0);renderer.render(scene,camera)}}
 addEventListener('resize',resize,{passive:true});
-if(reduce){document.querySelector('#stage').style.opacity='.72'}
-if('requestIdleCallback'in window)requestIdleCallback(boot,{timeout:1200});else setTimeout(boot,250);
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&raf){cancelAnimationFrame(raf);raf=0}else if(!document.hidden&&renderer&&!reduce&&active&&!raf)raf=requestAnimationFrame(draw)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&frame){cancelAnimationFrame(frame);frame=0}else if(!document.hidden&&renderer&&!reduced&&visible&&!frame)frame=requestAnimationFrame(render)});
+async function boot(){try{THREE=await import('https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js');build()}catch(err){console.error('FORGEIQ 3D scene failed to initialize',err);loading.textContent='3D PREVIEW UNAVAILABLE — EXPLORE THE PROCESS BELOW';loading.classList.add('hide')}}
+if('requestIdleCallback' in window)requestIdleCallback(boot,{timeout:900});else setTimeout(boot,150);
 </script>
 </body>
 </html>
