@@ -86,7 +86,6 @@ function build(){
  scene.add(new THREE.HemisphereLight(0xf1f5f4,0x35464d,2.15));
  const key=new THREE.DirectionalLight(0xffffff,4.2);key.position.set(-5,9,7);scene.add(key);
  const rim=new THREE.DirectionalLight(0xc8f16b,2.8);rim.position.set(7,4,-5);scene.add(rim);
- const cool=new THREE.AreaLight ? null : null;
  const fill=new THREE.PointLight(0x8ac3d0,85,18);fill.position.set(-4,2,4);scene.add(fill);
  const floor=mesh(new THREE.PlaneGeometry(100,100),new THREE.MeshStandardMaterial({color:0x9ca9ad,metalness:.18,roughness:.86}),scene,0,-1.45,0,-Math.PI/2);
  const grid=new THREE.GridHelper(54,90,0x263a42,0x62737a);grid.position.y=-1.43;grid.material.transparent=true;grid.material.opacity=.23;scene.add(grid);
